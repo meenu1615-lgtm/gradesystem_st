@@ -1,0 +1,20 @@
+# Environment variables
+.env
+
+# Virtual environments
+newenv/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Vector store (optional)
+my_store/
